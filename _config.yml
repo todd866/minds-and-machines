@@ -1,0 +1,4 @@
+title: Minds and Machines
+description: Ian Todd · Mathematical companion and working notes
+theme: jekyll-theme-minimal
+exclude: [formal, verify.py, lean-toolchain, 2027-edition]
