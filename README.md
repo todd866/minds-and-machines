@@ -8,6 +8,8 @@ This is the author's mathematical companion to *Bayesian Descriptions Are Not Me
 
 **[Read the 2027 follow-up](https://github.com/todd866/minds-and-machines/tree/main/2027-edition)** · [Paper proofs](https://github.com/todd866/minds-and-machines/blob/main/formal/BeyondBayesian.lean) · [Timing example](https://github.com/todd866/minds-and-machines/blob/main/formal/Timing.lean)
 
+**Work in progress:** what this line of work is growing into is in the [Workshop](https://github.com/todd866/workshop).
+
 ## What counts as a mechanism?
 
 Suppose a proposed controller treats two histories as the same state. Apply the same intervention to both. If their responses differ beyond the stated tolerance, the proposed state omitted a distinction the task requires. Finding that collision rules out this particular description. A richer Bayesian algorithm or a coupled physical system could still pass the test.
