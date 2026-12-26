@@ -28,3 +28,20 @@ The original criterion asks whether a proposed state preserves the responses nee
 * `necessary_distinction` shows that every exact realiser must separate these two histories. It can do so in other coordinates.
 
 An observer using the six uninformative tests could record perfect agreement indefinitely. Adding a single discriminating intervention changes the conclusion. A Bayesian controller that represents the relevant timing relations can pass the same test. The open empirical question is which physical variables carry those relations through to action.
+
+## Does the device use the number we can see?
+
+[Try the two readers](https://todd866.github.io/minds-and-machines/#experiment) · [Intervention.lean](../formal/Intervention.lean)
+
+Give both readers the raw history and the three pair totals. At query time the first uses the stored totals. The second calculates them again from the raw history. For every intact history and every input the devices agree. A readout of their memory before the query would agree too.
+
+Set just the stored left–centre total to zero once, after learning and before the query. Leave the underlying history intact. For the together history the totals were (4, 4, 4). Test `010` gives signs (−, +, −) for the three pairs.
+
+| Calculation | Weighted sum | Output |
+| --- | ---: | ---: |
+| Intact or recomputed | −1600 + 2304 − 1600 = −896 | 1 |
+| Edited totals | 0 + 2304 − 1600 = 704 | 0 |
+
+The offset history is a control. Its totals were already (0, 4, 0), so clearing the first total changes neither answer. In the together history, exactly `010` and `101` distinguish the edited devices. The edit is momentary. Holding the total at zero throughout recomputation would be a different intervention.
+
+The experiment separates the two specified designs. Other implementations could give the same response to this edit. A physical experiment would also have to establish that the edit selectively reached the proposed storage site.

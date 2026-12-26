@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Bayesian descriptions are not mechanisms · Ian Todd</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/reader.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/reader.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip" href="#paper">Skip to article</a>
+  <header class="top">
+    <nav aria-label="Reading tools">
+      <a class="journal" title="Article (⌘1)" href="#paper">Minds and Machines</a>
+      <a class="jump" href="#experiment" title="Timing experiment (⌘2)">Experiment</a>
+      <a href="#reading-the-paper-with-lean" title="Proof guide (⌘3)">Proofs</a>
+      <div class="tools" hidden>
+        <button id="appearance" aria-label="Toggle light and dark" title="Toggle light and dark (⇧⌘D)"></button>
+        <button id="menu" aria-label="Commands and settings" title="Commands and settings (⌘K)">☰</button>
+      </div>
+    </nav>
+    <div id="find" hidden role="search">
+      <input type="search" placeholder="Find in article" aria-label="Find in article">
+      <output></output><button aria-label="Previous result" title="Previous (Shift Enter)">↑</button>
+      <button aria-label="Next result" title="Next (Enter)">↓</button>
+      <button aria-label="Close find" title="Close (Esc)">×</button>
+    </div>
+  </header>
+  <main id="paper">
+    <article>{{ content }}</article>
+    <aside id="experiment" aria-labelledby="demo-title" hidden>
+      <div class="fig-head">
+        <h2 id="demo-title">Two readers</h2>
+        <a href="https://github.com/todd866/minds-and-machines/tree/main/2027-edition">Calculation ↗</a>
+      </div>
+      <p>Only the centre signal shifts. Each pair scores +1 for agreement and −1 for disagreement.</p>
+      <div class="traces" aria-label="Four encounters per signal"></div>
+      <fieldset><legend>Test input <span>0 means + &nbsp; 1 means −</span></legend>
+        <div id="choices"></div>
+      </fieldset>
+      <label class="edit"><input id="clear" type="checkbox">Clear the stored left–centre total once</label>
+      <div aria-live="polite" aria-atomic="true">
+        <table class="answers">
+          <thead><tr><th scope="col">Output</th><th scope="col">Together</th><th scope="col">Offset</th></tr></thead>
+          <tbody><tr><th scope="row">Uses stored totals</th><td></td><td></td></tr>
+            <tr><th scope="row">Recomputes</th><td></td><td></td></tr></tbody>
+        </table>
+        <p id="finding"></p>
+      </div>
+      <div class="foot"><button id="reset" title="Restore test 010 and intact totals (R)">Reset</button>
+        <a href="https://github.com/todd866/minds-and-machines/blob/main/formal/Intervention.lean">Lean proof ↗</a>
+      </div>
+    </aside>
+  </main>
+  <dialog id="commands" aria-label="Commands and settings">
+    <form method="dialog"><input aria-label="Filter commands" type="search" placeholder="Find a command">
+      <button value="close" title="Close (Esc)" aria-label="Close">×</button></form>
+    <div id="actions"></div>
+    <label>Appearance <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+  </dialog>
+</body>
+</html>

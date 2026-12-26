@@ -7,7 +7,7 @@ import tempfile
 
 root = Path(__file__).resolve().parent / "formal"
 with tempfile.TemporaryDirectory() as build:
-    for module in ("BeyondBayesian", "Timing"):
+    for module in ("BeyondBayesian", "Timing", "Intervention"):
         source = (root / (module + ".lean")).read_text()
         names = set(re.findall(r"^theorem (\w+)", source, re.M))
         if re.search(r"\b(sorry|admit|axiom|native_decide)\b", source):
